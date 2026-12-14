@@ -3,7 +3,9 @@ name = "lab11-sentiment"
 version = "0.1.0"
 description = "Lab 11 - zero-shot sentiment classifier deployed to AWS Lambda via SAM"
 requires-python = ">=3.12"
-dependencies = []
+dependencies = [
+    "ruff>=0.15.12",
+]
 
 [dependency-groups]
 integration = [

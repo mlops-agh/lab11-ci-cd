@@ -1,15 +1,14 @@
 import os
-import json
-import numpy as np
 from contextlib import asynccontextmanager
 from pathlib import Path
+
+import numpy as np
 import onnxruntime as ort
 from fastapi import FastAPI, Request
 from mangum import Mangum
 from tokenizers import Tokenizer
 
 from sentiment_app.models import SentimentRequest, SentimentResponse
-
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 DEFAULT_ONNX_PATH = BASE_DIR / "model/onnx/zeroshot.onnx"
